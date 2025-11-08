@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>cuisines</title>
+</head>
+
+<body>
+    <h1>
+        Cuisines
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/List_of_cuisines">OnlineResources</a></li>
+        <li><a href="#">Top 10 Most Exquisite Cuisines from Around the World
+        </a></li>
+        <li><a href="#">Contact Us</a></li>
+    </ul>
+    <h2>Cuisines from around the world</h2>
+    <p>Italian, Chinese, Thai, Indian, French, Japanese, and Mexican cuisines are widely recognized as the top seven globally.
+    These culinary traditions are renowned for their distinct flavors, exceptional ingredients, and rich cultural heritage.</p>
+    <h2>Italian cuisine</h2>
+    <img src="images.jpeg" alt="Cuisines" width="300">
+    <p>Italian cuisine is a Mediterranean cuisine consisting of the ingredients, recipes, and cooking techniques developed in
+    Italy since Roman times, and later spread around the world together with waves of Italian diaspora.</p>
+    
+    <h3>French cuisine
+        .</h3>
+    <img src="french_food_macarons_shutterstock_62967172-2.jpg" alt="Cuisines" width="300">
+    <p>French cuisine is renowned for its diverse and flavorful dishes, with many dishes featuring a mix of regional
+    specialties and classic techniques. Some of the most well-known French foods include coq au vin, cassoulet, steak
+    tartare, and various desserts like macarons and crème brûlée. France is also famous for its cheeses, with over 452
+    different classifications..</p>
+    <h1>THANK YOU</h1>
+    
+
+
+</body>
